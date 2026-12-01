@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carolina Feldbaum — Portfolio</title>
+<meta name="description" content="Carolina Feldbaum, Buenos Aires. Portfolio de diseño gráfico y comunicación visual, y portfolio de creación de contenido.">
+<meta property="og:title" content="Carolina Feldbaum — Portfolio">
+<meta property="og:description" content="Graphic Designer & Visual Communicator · Content Creator. Buenos Aires, Argentina.">
+<meta property="og:url" content="https://carolinafeldbaum.github.io/">
+<meta name="theme-color" content="#EEC5D8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400..600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/* Portada de entrada: elegí perfil. Mismo universo que los dos portfolios. */
+:root{--rosa:#EEC5D8;--rosa2:#F7DCEB;--blanco:#F8F6F3;--negro:#151515;--tinta2:#4b474f;
+--chrome:linear-gradient(112deg,#8d8a92 0%,#f5f5f7 16%,#a3a0a7 30%,#e8e9eb 44%,#77747c 58%,#fafafb 74%,#b3b1b7 88%,#e2e3e5 100%)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:var(--blanco);color:var(--negro);font:16px/1.5 'Instrument Sans',system-ui,sans-serif;display:grid;grid-template-rows:1fr auto;overflow-x:clip}
+main{display:grid;place-items:center;padding:48px max(5vw,18px)}
+.box{width:min(1100px,100%)}
+h1{margin:0;text-align:center;font:400 clamp(64px,11vw,150px)/.9 'Pinyon Script',cursive}
+.sub{text-align:center;margin:14px 0 48px;font:700 12px/1 'Archivo',sans-serif;font-stretch:125%;letter-spacing:.24em;text-transform:uppercase}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pick a{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:min(46vh,380px);padding:26px;text-decoration:none;color:inherit;border:1.5px solid var(--negro);transition:transform .35s,box-shadow .35s}
+.pick a:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--negro)}
+.pick .cc{background:var(--rosa2)}
+.pick .gd{background:var(--chrome)}
+.pick small{font:700 12px/1 'Archivo',sans-serif;font-stretch:125%;letter-spacing:.2em;text-transform:uppercase}
+.pick b{display:block;font:900 clamp(44px,6.4vw,92px)/.86 'Archivo',sans-serif;font-stretch:62%;text-transform:uppercase}
+.pick span{display:block;margin-top:14px;font-size:15px;color:var(--tinta2);max-width:30ch}
+.pick i{font-style:normal;font-size:28px;align-self:flex-end}
+footer{padding:20px max(5vw,18px);border-top:1.5px solid var(--negro);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px}
+footer a{color:inherit}
+@media(max-width:700px){.pick{grid-template-columns:1fr}.pick a{min-height:220px}}
+@media(prefers-reduced-motion:reduce){.pick a{transition:none}}
+</style>
+</head>
+<body>
+<main><div class="box">
+  <h1>Carolina Feldbaum</h1>
+  <p class="sub">Buenos Aires, Argentina</p>
+  <nav class="pick" aria-label="Elegí un portfolio">
+    <a class="cc" href="content-creator/"><small>Portfolio 01</small><div><b>Content<br>Creator</b><span>Fotografía, video, UGC y campañas para marcas.</span></div><i>↗</i></a>
+    <a class="gd" href="graphic-designer/"><small>Portfolio 02</small><div><b>Graphic<br>Designer</b><span>Identidad visual, editorial, UX/UI, motion e IA.</span></div><i>↗</i></a>
+  </nav>
+</div></main>
+<footer><span>Carolina Feldbaum © 2026</span><span><a href="https://www.instagram.com/carofeld/">@carofeld</a> · <a href="mailto:carolinafeldbaum@gmail.com">carolinafeldbaum@gmail.com</a></span></footer>
+</body>
+</html>
